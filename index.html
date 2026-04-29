@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 24th Anniversary ❤️</title>
+
+  <!-- Google Fonts: Cormorant Garamond (romantic serif) + Lato (clean sans-serif) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== -->
+  <!--   MUSIC BUTTON        -->
+  <!-- ===================== -->
+  <!-- 
+    Optional background music. 
+    Replace 'music.mp3' with your actual audio file in the same folder.
+  -->
+  <!-- <div id="music-btn" onclick="toggleMusic()" title="Toggle Music">
+    🎵
+  </div>
+  <audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg" />
+    <!-- Replace music.mp3 with your own audio file -->
+  <!-- </audio> -->  
+
+
+  <!-- ===================== -->
+  <!--   SECTION 1: HERO     -->
+  <!-- ===================== -->
+  <section id="hero">
+    <!-- Floating decorative petals (created by JS) -->
+    <div id="petals-container"></div>
+
+    <div class="hero-content fade-in">
+      <p class="hero-sub">With all my love</p>
+      <h1 class="hero-title">Happy 24th Anniversary Mom & Dad</h1>
+      <p class="hero-heart">❤️</p>
+      <p class="hero-tagline">A small surprise from your daughter</p>
+
+      <!-- Scroll-down button -->
+      <a href="#letter" class="btn" onclick="smoothScroll(event, 'letter')">
+        Lets Begin!
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ===================== -->
+  <!--   SECTION 2: LETTER   -->
+  <!-- ===================== -->
+  <section id="letter">
+    <div class="section-inner">
+      <h2 class="section-heading">A Letter from My Heart</h2>
+      <div class="letter-box">
+        <!-- 
+          TYPEWRITER TEXT — Edit this message below.
+          The JavaScript will type it out letter by letter automatically.
+        -->
+        <p id="typewriter-text" class="typewriter"></p>
+
+        <!-- This is the full message that gets typed. Edit it here! -->
+        <div id="full-letter" style="display:none;">
+Dear Mummy & Papa,
+
+Its 24 years now, and more to come. 
+Two people who chose each other every single day.
+Through happy times, tough times, and all the small moments in between.
+Watching you both has shown me what true love really is.
+
+You gave me a home full of love and comfort.
+You gave me a childhood where I always felt safe.
+You gave me support even when I didn’t ask for it.
+You gave me strength when I felt weak.
+You gave me everything without expecting anything back.
+
+Thank you for always being there for me.
+Thank you for being my support and my biggest blessing.
+
+Here's to forever🧿❤️.
+        </div>
+
+        <p class="signature">– Gunnu ❤️</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== -->
+  <!--   SECTION 3: VIDEO    -->
+  <!-- ===================== -->
+  <section id="video-section">
+    <div class="section-inner">
+      <h2 class="section-heading">Our Beautiful Journey</h2>
+
+      <div class="video-wrapper">
+        <!-- 
+          VIDEO PLAYER
+          To use your own video: replace the 'src' below with your video file name,
+          e.g., src="family.mp4"
+          Or paste a YouTube embed URL in an <iframe> instead.
+        -->
+        <video controls poster="">
+          <source src="/anniversary_video_2.mp4" type="video/mp4" />
+          <!-- Replace video.mp4 with your actual video file -->
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <p class="video-caption">Every moment with you is special ❤️</p>
+    </div>
+  </section>
+
+
+  <!-- ===================== -->
+  <!--   SECTION 4: NOTES    -->
+  <!-- ===================== -->
+  <section id="notes">
+    <div class="section-inner">
+      <h2 class="section-heading">Little Note for You</h2>
+
+        <div class="note-card">
+          <p>Thank you for always being there for me.
+
+            You both are my safe place in this whole wide world.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================= -->
+  <!--   SECTION 5: SURPRISE     -->
+  <!-- ========================= -->
+  <section id="surprise">
+    <div class="section-inner">
+      <h2 class="section-heading">One Last Thing…</h2>
+      <p class="surprise-hint">Are you ready?</p>
+
+      <!-- Button that triggers the surprise -->
+      <button class="btn btn-surprise" onclick="revealSurprise()">
+        Click for a Cute Surprise 
+      </button>
+
+      <!-- Hidden message, revealed on click -->
+      <div id="surprise-message" class="surprise-message hidden">
+        <p>You are the best parents ever.
+
+            I love you both more than words can ever express 🧿❤️</p>
+        <p class="surprise-sub">🌸Happy Anniversary, Mummy & Papa🌸</p>
+      </div>
+
+      <!-- Hearts container (filled by JS) -->
+      <div id="hearts-container"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== -->
+  <!--   FOOTER              -->
+  <!-- ===================== -->
+  <footer>
+    <p>🌸 I LOVE YOU 🌸</p>
+  </footer>
+
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
